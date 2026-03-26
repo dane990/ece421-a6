@@ -1,0 +1,7 @@
+[package]
+name = "Assignment6Question1"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sqlite = "0.31"
